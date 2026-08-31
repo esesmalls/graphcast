@@ -1,2 +1,10 @@
 jax==0.4.23
 jaxlib==0.4.23
+# Pins required for compatibility with jax 0.4.23. Without these, pip resolves
+# newer releases (dm-haiku 0.0.17, xarray 2026.x, pandas 3.x, ...) whose APIs
+# are incompatible with jax 0.4.23 and break graphcast at import/runtime.
+numpy==1.26.4
+dm-haiku==0.0.11
+chex==0.1.86
+xarray==2024.1.1
+pandas==2.1.4

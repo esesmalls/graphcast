@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# GraphCast package build metadata (editable install)
+*.egg-info/
+
+# Downloaded model params / datasets / normalization stats (fetched at runtime
+# from gs://dm_graphcast, see README)
+param/
+dataset/
+stats/
